@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://py38.github.io/sc-plomberie-chauffage-pelousey/sitemap.xml
